@@ -35,7 +35,7 @@ Created an interactive dashboard that transforms raw EV data into meaningful ins
 
 ## 📂 Project Structure
 - Electric-Vehicle-Dashboard/
-└── EV_Dashboard.twb
+└── EV_Project.twb
 └── README.md
 
 ---
